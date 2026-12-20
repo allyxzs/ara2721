@@ -1,0 +1,32 @@
+# ARA 2721 — Field Biologist · Amphibians
+# Local-first: keep raw survey data, vouchers and exports out of git
+*.local.json
+*.local.md
+*.local.csv
+exports/
+field-data/
+vouchers/
+recordings/
+photos/
+gps-tracks/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node / tooling (tests run with plain node, no install needed)
+node_modules/
+npm-debug.log*
+coverage/
+
+# Temporary files
+*.tmp
+*.log
+.cache/
